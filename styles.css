@@ -1,0 +1,90 @@
+body {
+  margin: 0;
+  padding: 0;
+}
+.nav {
+  background-color: pink;
+  color: black;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 10px 15px;
+}
+.search-box input {
+  border-radius: 15px;
+  color: black;
+  padding: 10px 15px;
+  font-size: 15px;
+}
+.search-box button {
+  border-radius: 15px;
+  background-color: green;
+  padding: 10px 12px;
+  font-size: 15px;
+  color: white;
+}
+.items {
+  display: flex;
+  justify-content: space-between;
+  font-size: 20px;
+  font-weight: 300;
+  padding: 20px;
+}
+.container {
+  background-color: brown;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-around;
+  gap: 30px;
+
+  padding: 20px;
+}
+.card {
+  width: 280px;
+  height: auto;
+  background-color: white;
+  border-radius: 10px;
+}
+
+.card h3 {
+  margin-inline: 30px;
+  padding-top: 10px;
+  margin-bottom: -10px;
+}
+
+.card img {
+  width: 95%;
+  height: 150px;
+  object-fit: cover;
+  border-radius: 8px;
+  margin-inline:5px;
+  /* margin-inline: 5px; */
+}
+
+.card p {
+  display: inline-block;
+  padding: 5px 8px;
+  border-radius: 5px;
+  font-weight: bold;
+  margin-inline:5px;
+  text-decoration: none;
+  color: black;
+}
+
+.blue {
+  background-color: rgb(119, 119, 239);
+}
+
+.green {
+  background-color: rgb(124, 234, 124);
+}
+
+.pink {
+  background-color: pink;
+}
+
+
+.card-link {
+  text-decoration: none;
+  color: blacks;
+}
