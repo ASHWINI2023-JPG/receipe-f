@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<!-- saved from url=(0032)http://127.0.0.1:5500/index.html -->
+<html><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+        <title> 🍔Recipe app</title>
+        <link rel="stylesheet" href="./Recipe app-f_files/styles.css">
+    </head>
+    <body>
+        
+        <div class="nav">
+        <h1>
+            Recipe App
+        </h1>
+        <div class="search-box">
+        <input type="text" placeholder="Search recipes...">
+        <button>search</button>
+         </div>
+         </div>
+        <br>
+        <div class="items" <h2="">Checkout these receipes
+        <select>items
+        <option>All</option>
+        <option>veg</option>
+        <option>non veg</option>
+        <option>easy</option>
+        <option>medium</option>
+        <option>hard</option>
+            </select>
+        </div>
+        <div class="container"> 
+
+           <a href="http://127.0.0.1:5500/briyani.html" class="card-link">   
+           <div class="card">
+             <h3>Chicken briyani</h3>   
+             <p class="tag blue">medium</p>
+             <p class="tag green">60 mins</p>
+             <p class="tag pink">non-veg</p>
+             <img src="./Recipe app-f_files/chicken briyani.jpg" width="150px">
+            </div>
+          </a>
+ <a href="http://127.0.0.1:5500/briyani.html" class="card-link">   
+            <div class="card">
+             <h3>Dosa</h3>   
+             <p class="tag blue">medium</p>
+             <p class="tag green">15 mins</p>
+             <p class="tag pink">veg</p>
+             <img src="./Recipe app-f_files/dosa.jpg" width="150px">
+            </div>
+            </a>
+            
+            <div class="card">
+             <h3>Idli</h3>   
+             <p class="tag blue">easy</p>
+             <p class="tag green">15 mins</p>
+             <p class="tag pink">veg</p>
+             <img src="./Recipe app-f_files/idli.jpg" width="150px">
+            </div>
+            
+            <div class="card">
+             <h3>Bisi Bele Bath </h3>   
+             <p class="tag blue">medium</p>
+             <p class="tag green">30 mins</p>
+             <p class="tag pink">veg</p>
+             <img src="./Recipe app-f_files/bisi.jpeg" width="150px">
+            </div>
+
+          
+            <div class="card">
+             <h3>kothu parotta</h3>   
+             <p class="tag blue">medium</p>
+             <p class="tag green">60 mins</p>
+             <p class="tag pink">non-veg</p>
+             <img src="./Recipe app-f_files/kothu parota.jpg" width="150px">
+            </div>
+
+            <div class="card">
+             <h3>Tamirand Rice</h3>   
+             <p class="tag blue">easy</p>
+             <p class="tag green">25 mins</p>
+             <p class="tag pink">veg</p>
+             <img src="./Recipe app-f_files/tamirand.jpg" width="150px">
+            </div>
+
+            <div class="card">
+             <h3>Coconut Chutney</h3>   
+             <p class="tag blue">medium</p>
+             <p class="tag green">10 mins</p>
+             <p class="tag pink">veg</p>
+             <img src="./Recipe app-f_files/coconut chutney.jpg" width="150px">
+            </div>
+
+            <div class="card">
+             <h3>Medu Vada</h3>   
+             <p class="tag blue">medium</p>
+             <p class="tag green">15 mins</p>
+             <p class="tag pink">veg</p>
+             <img src="./Recipe app-f_files/vada.jpg" width="150px">
+            </div>
+
+            <div class="card">
+             <h3>Paneer Butter Masala</h3>   
+             <p class="tag blue">medium</p>
+             <p class="tag green">40 mins</p>
+             <p class="tag pink">veg</p>
+             <img src="./Recipe app-f_files/butter masala.jpg" width="150px">
+            </div>
+
+            <div class="card">
+             <h3>Pasta</h3>   
+             <p class="tag blue">medium</p>
+             <p class="tag green">30 mins</p>
+             <p class="tag pink">veg</p>
+             <img src="./Recipe app-f_files/pasta.jpg" width="150px">
+            </div>
+
+            <div class="card">
+             <h3>Mushroom Rice</h3>   
+             <p class="tag blue">medium</p>
+             <p class="tag green">30 mins</p>
+             <p class="tag pink">veg</p>
+             <img src="./Recipe app-f_files/MUSHROOM RICE.jpg" width="150px">
+            </div>
+
+        </div>
+        
+    <!-- Code injected by live-server -->
+<script>
+	// <![CDATA[  <-- For SVG support
+	if ('WebSocket' in window) {
+		(function () {
+			function refreshCSS() {
+				var sheets = [].slice.call(document.getElementsByTagName("link"));
+				var head = document.getElementsByTagName("head")[0];
+				for (var i = 0; i < sheets.length; ++i) {
+					var elem = sheets[i];
+					var parent = elem.parentElement || head;
+					parent.removeChild(elem);
+					var rel = elem.rel;
+					if (elem.href && typeof rel != "string" || rel.length == 0 || rel.toLowerCase() == "stylesheet") {
+						var url = elem.href.replace(/(&|\?)_cacheOverride=\d+/, '');
+						elem.href = url + (url.indexOf('?') >= 0 ? '&' : '?') + '_cacheOverride=' + (new Date().valueOf());
+					}
+					parent.appendChild(elem);
+				}
+			}
+			var protocol = window.location.protocol === 'http:' ? 'ws://' : 'wss://';
+			var address = protocol + window.location.host + window.location.pathname + '/ws';
+			var socket = new WebSocket(address);
+			socket.onmessage = function (msg) {
+				if (msg.data == 'reload') window.location.reload();
+				else if (msg.data == 'refreshcss') refreshCSS();
+			};
+			if (sessionStorage && !sessionStorage.getItem('IsThisFirstTime_Log_From_LiveServer')) {
+				console.log('Live reload enabled.');
+				sessionStorage.setItem('IsThisFirstTime_Log_From_LiveServer', true);
+			}
+		})();
+	}
+	else {
+		console.error('Upgrade your browser. This Browser is NOT supported WebSocket for Live-Reloading.');
+	}
+	// ]]>
+</script>
+
+</body></html>
